@@ -1,1 +1,1 @@
-![](https://banner2.kisspng.com/20180330/kaq/kisspng-godzilla-reboot-silhouette-kaiju-clip-art-godzilla-5abe35d0c42232.9079032615224150568034.jpg)
+![](https://i.pinimg.com/originals/16/72/c9/1672c9908cc1fc56b168fca54613c142.jpg)
